@@ -15,19 +15,31 @@
 
 > Practice + Every day = **Success**
 
----
-
 ## 🚀 Current Projects
 
 - 📈 **MoniSimple** – A professional and lightweight CPU and RAM monitor extension for GNOME Shell 46.
 
----
+## What I'm Doing
 
-## 📫 Contact
-- GitLab: [DucHuynhTrung](https://gitlab.com/DucHuynhTrung) (main)
-- GitHub: [DucHuynhTrung](https://github.com/DucHuynhTrung)
-- LinkedIn: [huynhtrungducgrowth](https://linkedin.com/in/DucHuynhTrung)
-- Facebook: [ducht.indie](https://www.facebook.com/ducht.indie/)
-- X: [@DucHuynhTrung](https://twitter.com/@DucHuynhTrung)
-- Email: huynhtrungduc.growth@gmail.com
-- Telegram: [DucHuynhTrung](https://t.me/DucHuynhTrung)
+- **Living in the future** - Learning and building tools to make agentic engineering faster for everyone
+- **Rapid prototyping** - Full apps in days, not months
+
+## Company Working
+
+- 8/2024 > **Current** - [MoMo](https://www.momo.vn/) - Customizing ERP software (Microsoft Dynamic NAV 2017) for the finance department.
+- 7/2021 > 7/2024 - [eBOSS](https://eboss.vn/) - Custom ERP software design (Winform) for small and medium-sized manufacturing companies.
+
+## Connect
+
+[![DucHuynhTrung](https://img.shields.io/badge/@DucHuynhTrung-61DAFB?logo=gitlab&logoColor=white)](https://gitlab.com/DucHuynhTrung)
+[![DucHuynhTrung](https://img.shields.io/badge/@DucHuynhTrung-black?logo=github&logoColor=white)](https://github.com/DucHuynhTrung)
+[![LinkedIn](https://img.shields.io/badge/Huynh_Trung_Duc-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/DucHuynhTrung)
+[![ducht.indie](https://img.shields.io/badge/Facebook-blue?logo=facebook&logoColor=white)](https://www.facebook.com/ducht.indie/)
+[![Twitter](https://img.shields.io/badge/-@DucHuynhTrung-1DA1F2?style=flat-square&logo=twitter&logoColor=white)](https://twitter.com/@DucHuynhTrung)
+[![DucHuynhTrung](https://img.shields.io/badge/Telegram-blue?logo=telegram&logoColor=white)](https://t.me/DucHuynhTrung)
+[![huynhtrungduc.growth@gmail.com](https://img.shields.io/badge/gmail-blue?logo=gmail&logoColor=white)](mailto:huynhtrungduc.growth@gmail.com)
+
+## Philosophy
+
+> "Ship beats perfect" - I build tools to solve my own problems, then share them with the world. Currently exploring how AI changes everything about software development.
+
