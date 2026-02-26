@@ -13,7 +13,7 @@
 ![Microsorf Dynamic NAV 2017](https://img.shields.io/badge/Microsorf_Dynamic_NAV_2017-0089FF?logo=erpnext&logoColor=white)
 ![Web](https://img.shields.io/badge/Web-4285F4?logo=googlechrome&logoColor=white)
 
-> 
+> Practice + Every day = **Success**
 
 ---
 
