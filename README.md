@@ -15,7 +15,7 @@
 
 > Practice + Every day = **Success**
 
-## 🚀 Current Projects
+## Current Projects
 
 - 📈 **MoniSimple** – A professional and lightweight CPU and RAM monitor extension for GNOME Shell 46.
 
