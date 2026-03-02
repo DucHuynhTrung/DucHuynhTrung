@@ -1,5 +1,7 @@
 # Hi, I'm Đức 👋
 
+> I'm building ERP and SaaS and SaaS for AI Agents
+
 📍 Vietnam | 💻 Full-stack / ERP | 🚀 Start Up (Indie Hacker)
 
 ![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=white)
@@ -12,8 +14,6 @@
 ![ERP](https://img.shields.io/badge/ERP-0089FF?logo=erpnext&logoColor=white)
 ![Microsorf Dynamic NAV 2017](https://img.shields.io/badge/Microsorf_Dynamic_NAV_2017-0089FF?logo=erpnext&logoColor=white)
 ![Web](https://img.shields.io/badge/Web-4285F4?logo=googlechrome&logoColor=white)
-
-> Practice + Every day = **Success**
 
 ## Current Projects
 
@@ -40,6 +40,8 @@
 [![huynhtrungduc.growth@gmail.com](https://img.shields.io/badge/gmail-blue?logo=gmail&logoColor=white)](mailto:huynhtrungduc.growth@gmail.com)
 
 ## Philosophy
+
+> Practice + Every day = **Success**
 
 > "Ship beats perfect" - I build tools to solve my own problems, then share them with the world. Currently exploring how AI changes everything about software development.
 
